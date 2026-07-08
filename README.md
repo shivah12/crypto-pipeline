@@ -67,6 +67,7 @@ The architecture was redesigned to use dedicated workers.
 
 ![alt_text](images/image.png)
 
+
 Separating high-frequency ingestion from scheduled aggregation prevents starvation and allows each workload to scale independently.
 
 ---
