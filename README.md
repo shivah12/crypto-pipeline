@@ -22,7 +22,7 @@ Built with **Python, FastAPI, asyncio, Redis, RQ, PostgreSQL, Docker Compose, an
 ## Architecture
 
 images/
-![alt_text](images/architecture.png)
+![alt_text](architecture.png)
 ---
 
 ## Design Decisions
@@ -66,7 +66,7 @@ Since Binance continuously produced trade events, the `trades` queue never becam
 
 The architecture was redesigned to use dedicated workers.
 
-[alt_text](images/image.png)
+[alt_text](image.png)
 
 Separating high-frequency ingestion from scheduled aggregation prevents starvation and allows each workload to scale independently.
 
